@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SmartLibrary AI",
+  "description": "Academic Excellence with AI-driven circulation forecasting, search synthesis, and catalog inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
